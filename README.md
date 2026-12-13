@@ -1,16 +1,23 @@
-### Hi, I'm Yuzhe 👋
+# Hi, I'm Yuzhe (Kevin) 👋
 
-I help startups ship production AI features (RAG, agents, MCP) in their web apps —
-full-stack Next.js / Node, backed by 10+ years of backend systems.
+Indie builder crafting lightweight, practical web tools and AI apps for creative writers and everyday workflows.
 
-**Case studies** → [yuzhe.dev/en/portfolio](https://www.yuzhe.dev/en/portfolio)
+🌐 Personal site: [yuzhe.dev](https://www.yuzhe.dev)  
+✍️ Writing & dev notes: [dev.to/kevin8023](https://dev.to/kevin8023)
 
-- **StudioOps Admin** — SaaS operations console: subscriptions, credits, risk cases, RBAC, audit
-- **AI Business Agent Console** — support agent with cited RAG, MCP tools and human approval
+---
 
-Writing about building a one-person software business → [yuzhe.dev/en/blog](https://www.yuzhe.dev/en/blog) · [X @kevin8023zhou](https://x.com/kevin8023zhou)
+## 🛠️ What I'm Building
 
-### Products I'm building
+- **[Headcanon Wizard](https://headcanonwizard.com/)** — Free AI character, [OC](https://headcanonwizard.com/oc-headcanon-generator), and [ship headcanon generator](https://headcanonwizard.com/ship-headcanon-generator) for fic writers, roleplayers, and tabletop RPG creators (15 free ideas/day, no sign-up).
+- **[FanficWizard](https://fanficwizard.com/)** — Free AI fanfic generator for General & Teen-rated scenes with AO3-style tags, plus a [Fanfic Plot Generator](https://fanficwizard.com/fanfic-plot-generator) and [Fanfic AU Generator](https://fanficwizard.com/fanfic-au-generator).
 
-- [FanficWizard](https://fanficwizard.com/) — An AI fanfiction generator with free short scenes and paid chapter-by-chapter continuation. Choose a fandom, characters, tropes, and a point of view.
-  - [X reader generator](https://fanficwizard.com/x-reader-generator) for second-person / Y/N stories.
+---
+
+## 📚 Open Prompt Resources
+
+- **[fanfic-and-headcanon-prompts](https://github.com/kevin8023/fanfic-and-headcanon-prompts)** — A free, SFW Markdown library of copyable OC headcanons, ship prompts, fandom campfire scenes (BG3, Genshin Impact, Wizarding Worlds), and AU starters.
+
+---
+
+Feel free to open an issue or star the prompt library if it helps with your next draft!
