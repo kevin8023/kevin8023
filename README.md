@@ -16,7 +16,9 @@ Indie builder crafting lightweight, practical web tools and AI apps for creative
 
 ---
 
-## 📚 Open Prompt Resources
+## 📚 Open Resources
+
+- **[Swatch proof sheet](swatch-proof.md)** — A tiny offline Node.js script that turns hex colors into a labeled SVG, with a contrast check for each label and a three-size proofreading checklist.
 
 - **[fanfic-and-headcanon-prompts](https://github.com/kevin8023/fanfic-and-headcanon-prompts)** — A free, SFW Markdown library of copyable OC headcanons, ship prompts, fandom campfire scenes (BG3, Genshin Impact, Wizarding Worlds), and AU starters.
 

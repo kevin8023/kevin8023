@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="610" viewBox="0 0 860 610" role="img" aria-labelledby="title desc" font-family="system-ui, sans-serif">
+  <title id="title">Swatch proof · sRGB</title>
+  <desc id="desc">Solid colors with black or white labels: B9848C, B57975, 7A9994, 87987A, F0EEF0, EFE6D5.</desc>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="32" y="53" font-size="30" fill="#202839" font-weight="700">Swatch proof</text>
+  <text x="828" y="51" text-anchor="end" font-size="18" fill="#4b5563">sRGB  /  label contrast</text>
+  <g transform="translate(32 86)" fill="#000000">
+    <rect width="392" height="152" rx="14" fill="#B9848C"/>
+    <text x="26" y="73" font-size="41" font-weight="700">#B9848C</text>
+    <text x="28" y="112" font-size="20">Black label · 6.74:1</text>
+  </g>
+  <g transform="translate(436 86)" fill="#000000">
+    <rect width="392" height="152" rx="14" fill="#B57975"/>
+    <text x="26" y="73" font-size="41" font-weight="700">#B57975</text>
+    <text x="28" y="112" font-size="20">Black label · 5.96:1</text>
+  </g>
+  <g transform="translate(32 250)" fill="#000000">
+    <rect width="392" height="152" rx="14" fill="#7A9994"/>
+    <text x="26" y="73" font-size="41" font-weight="700">#7A9994</text>
+    <text x="28" y="112" font-size="20">Black label · 6.81:1</text>
+  </g>
+  <g transform="translate(436 250)" fill="#000000">
+    <rect width="392" height="152" rx="14" fill="#87987A"/>
+    <text x="26" y="73" font-size="41" font-weight="700">#87987A</text>
+    <text x="28" y="112" font-size="20">Black label · 6.80:1</text>
+  </g>
+  <g transform="translate(32 414)" fill="#000000">
+    <rect width="392" height="152" rx="14" fill="#F0EEF0"/>
+    <text x="26" y="73" font-size="41" font-weight="700">#F0EEF0</text>
+    <text x="28" y="112" font-size="20">Black label · 18.19:1</text>
+  </g>
+  <g transform="translate(436 414)" fill="#000000">
+    <rect width="392" height="152" rx="14" fill="#EFE6D5"/>
+    <text x="26" y="73" font-size="41" font-weight="700">#EFE6D5</text>
+    <text x="28" y="112" font-size="20">Black label · 16.95:1</text>
+  </g>
+</svg>
