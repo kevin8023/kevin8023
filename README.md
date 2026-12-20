@@ -9,6 +9,8 @@ Indie builder crafting lightweight, practical web tools and AI apps for creative
 
 ## 🛠️ What I'm Building
 
+- **[AudioVocalRemover](https://audiovocalremover.com/)** — Split a recording into vocals and backing music, then listen to the two tracks in sync.
+- **[Video BG Remover AI](https://videobgremoverai.com/)** — Remove a video background without a green screen and export a transparent WebM clip.
 - **[Color Season Check](https://colorseasoncheck.com/)** — Compare seasonal palettes against a selfie, or start with an [eight-question color quiz](https://colorseasoncheck.com/color-analysis-quiz) without uploading a photo.
 - **[Fix Text in Image](https://fixtextinimage.com/)** — Replace a typo in a PNG or JPEG, including [garbled lettering in AI artwork](https://fixtextinimage.com/fix-ai-generated-image-text).
 - **[Headcanon Wizard](https://headcanonwizard.com/)** — Free AI character, [OC](https://headcanonwizard.com/oc-headcanon-generator), and [ship headcanon generator](https://headcanonwizard.com/ship-headcanon-generator) for fic writers, roleplayers, and tabletop RPG creators (15 free ideas/day, no sign-up).
